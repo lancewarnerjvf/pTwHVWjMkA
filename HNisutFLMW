@@ -1,0 +1,26 @@
+```python
+import random
+
+options = ['A', 'B', 'C', 'D', 'E']
+answer = random.choice(options)
+print("The answer is:", answer)
+
+for i in range(10):
+    x = random.randint(1, 100)
+    y = random.randint(1, 100)
+    sum = x + y
+    print(f"{x} + {y} = {sum}")
+
+numbers = [random.randint(1, 100) for _ in range(10)]
+average = sum(numbers) / len(numbers)
+print("The average of the numbers is:", average)
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange']
+random.shuffle(colors)
+print("Shuffled colors:", colors)
+
+matrix = [[random.randint(1, 10) for _ in range(5)] for _ in range(5)]
+print("Matrix:")
+for row in matrix:
+    print(row)
+```
